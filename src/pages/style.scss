@@ -88,7 +88,7 @@ body {
   margin: 25px 0;
   display: grid;
   width: 100%;
-  grid-template-columns: auto auto auto auto auto auto auto auto auto auto auto auto;
+  grid-template-columns: auto auto auto auto auto auto;
   grid-column-gap: 3px;
   grid-row-gap: 3px;
 }
@@ -215,11 +215,6 @@ body {
 
 // medium screens
 @media only screen and (max-width: 992px) {
-  .skills {
-    display: grid;
-    grid-template-columns: auto auto auto auto auto auto;
-  }
-
   .sm-row-even {
     display: inline;
   }
