@@ -4,7 +4,6 @@ import './slide.css';
 import NavSlide from '../components/NavSlide';
 import SlideName from '../components/SlideName';
 // import SlideScreenshot from '../components/SlideScreenshot';
-import SlideLinks from '../components/SlideLinks';
 import SiteMap from '../components/SiteMap';
 import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
 import { Link } from 'react-router-dom';
@@ -28,13 +27,16 @@ class XA extends Component {
                 />
                 <div className="container">
                     <SlideName name='Xfinity Assistant' />
-                    <SlideLinks
-                        liveHref='https://www.xfinity.com/xfinityassistant'
-                    />
                     <div className="slide-description shadow">
                         <div className="project-meta">
                             <p><strong>Role</strong><span>Software Engineer II → III</span></p>
                             <p><strong>Technologies</strong><span>React, TypeScript, PWA, Node.js, Accessibility</span></p>
+                            <p className="project-meta-links">
+                                <strong>Links</strong>
+                                <ul className="project-links">
+                                    <li><a href='https://www.xfinity.com/xfinityassistant' target="_blank" rel="noopener noreferrer" className="app-link">Live Site</a></li>
+                                </ul>
+                            </p>
                         </div>
 
                         <h2>Context</h2>

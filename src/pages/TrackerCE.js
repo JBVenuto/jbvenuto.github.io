@@ -3,7 +3,6 @@ import './slide.css';
 
 import NavSlide from '../components/NavSlide';
 import SlideName from '../components/SlideName';
-import SlideLinks from '../components/SlideLinks';
 import SiteMap from '../components/SiteMap';
 import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
 import { Link } from 'react-router-dom';
@@ -18,14 +17,17 @@ const TrackerCE = () => (
         />
         <div className="container">
             <SlideName name='Tracker-CE Documentation Website' />
-            <SlideLinks
-                liveHref='https://jbvenuto.github.io/tracker-ce/Home/'
-                gitHubHref='https://github.com/JBVenuto/tracker-ce'
-            />
             <div className="slide-description shadow">
                 <div className="project-meta">
                     <p><strong>Role</strong><span>Designer &amp; Developer</span></p>
                     <p><strong>Technologies</strong><span>Astro, TypeScript, Static Site Generation</span></p>
+                    <p className="project-meta-links">
+                        <strong>Links</strong>
+                        <ul className="project-links">
+                            <li><a href='https://jbvenuto.github.io/tracker-ce/Home/' target="_blank" rel="noopener noreferrer" className="app-link">Live Site</a></li>
+                            <li><a href='https://github.com/JBVenuto/tracker-ce' target="_blank" rel="noopener noreferrer" className="app-link">GitHub Repository</a></li>
+                        </ul>
+                    </p>
                 </div>
 
                 <h2>Context</h2>

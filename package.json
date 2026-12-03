@@ -15,7 +15,7 @@
     "web-vitals": "^6.2.3"
   },
   "scripts": {
-    "start": "concurrently -k \"sass --watch src/pages/style.scss:src/pages/main.css\" \"react-scripts start\"",
+    "start": "concurrently -k \"sass --watch src/pages/style.scss:src/pages/main.css\" \"sass --watch src/pages/slide.scss:src/pages/slide.css\" \"react-scripts start\"",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build",
     "build": "react-scripts build",
