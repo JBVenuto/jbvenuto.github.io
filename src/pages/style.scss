@@ -25,13 +25,12 @@ body {
 
   .nav {
     border-bottom-style: solid;
-    padding-top: 5px;
-    padding-bottom: 5px;
+    padding: 10px 8px;
+    gap: 10px;
 
     a {
-      margin: 10px 5px;
-      padding: 5px;
       @include font-main();
+      display: flex;
     }
   }
 }
@@ -215,6 +214,16 @@ body {
 
 // medium screens
 @media only screen and (max-width: 992px) {
+  .header {
+    .name__wrap {
+      width: 85%;
+    }
+
+    .header__logo img {
+      width: 42%;
+    }
+  }
+
   .sm-row-even {
     display: inline;
   }

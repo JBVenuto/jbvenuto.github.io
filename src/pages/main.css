@@ -11,14 +11,13 @@ body {
 }
 .wide-nav .nav {
   border-bottom-style: solid;
-  padding-top: 5px;
-  padding-bottom: 5px;
+  padding: 10px 8px;
+  gap: 10px;
 }
 .wide-nav .nav a {
-  margin: 10px 5px;
-  padding: 5px;
   font-family: "Roboto", sans-serif;
   color: #ffa500;
+  display: flex;
 }
 
 .nav-icon {
@@ -196,6 +195,12 @@ body {
 }
 
 @media only screen and (max-width: 992px) {
+  .header .name__wrap {
+    width: 85%;
+  }
+  .header .header__logo img {
+    width: 42%;
+  }
   .sm-row-even {
     display: inline;
   }
