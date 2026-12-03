@@ -3,9 +3,11 @@ import './slide.css';
 
 import NavSlide from '../components/NavSlide';
 import SlideName from '../components/SlideName';
+import SlideScreenshot from '../components/SlideScreenshot';
 import SiteMap from '../components/SiteMap';
 import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
 import { Link } from 'react-router-dom';
+import XA2 from '../images/gifs/XA2.gif';
 
 const AIExperiences = () => (
     <div>
@@ -17,6 +19,7 @@ const AIExperiences = () => (
         />
         <div className="container">
             <SlideName name='AI Experiences in Xfinity Assistant' />
+            <SlideScreenshot src={XA2} alt="AI experience in Xfinity Assistant animation" />
             <div className="slide-description shadow">
                 <div className="project-meta">
                     <p><strong>Role</strong><span>Software Engineer III</span></p>

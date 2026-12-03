@@ -3,10 +3,11 @@ import './slide.css';
 
 import NavSlide from '../components/NavSlide';
 import SlideName from '../components/SlideName';
-// import SlideScreenshot from '../components/SlideScreenshot';
+import SlideScreenshot from '../components/SlideScreenshot';
 import SiteMap from '../components/SiteMap';
 import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
 import { Link } from 'react-router-dom';
+import XA1 from '../images/gifs/XA1.gif';
 
 class XA extends Component {
     constructor(props) {
@@ -27,6 +28,7 @@ class XA extends Component {
                 />
                 <div className="container">
                     <SlideName name='Xfinity Assistant' />
+                    <SlideScreenshot src={XA1} alt="Xfinity Assistant interface animation" />
                     <div className="slide-description shadow">
                         <div className="project-meta">
                             <p><strong>Role</strong><span>Software Engineer II → III</span></p>

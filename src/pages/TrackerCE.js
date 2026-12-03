@@ -3,9 +3,11 @@ import './slide.css';
 
 import NavSlide from '../components/NavSlide';
 import SlideName from '../components/SlideName';
+import SlideScreenshot from '../components/SlideScreenshot';
 import SiteMap from '../components/SiteMap';
 import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io";
 import { Link } from 'react-router-dom';
+import trackerCeDocs from '../images/gifs/trackerCeDocs.gif';
 
 const TrackerCE = () => (
     <div>
@@ -17,6 +19,7 @@ const TrackerCE = () => (
         />
         <div className="container">
             <SlideName name='Tracker-CE Documentation Website' />
+            <SlideScreenshot src={trackerCeDocs} alt="Tracker-CE documentation website animation" />
             <div className="slide-description shadow">
                 <div className="project-meta">
                     <p><strong>Role</strong><span>Designer &amp; Developer</span></p>

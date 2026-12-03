@@ -34,12 +34,16 @@ h1 {
     margin-bottom: 5px;
 }
 
-.slide-screenshot {
-    display: block;
-    width: 85%;
-    height: auto;
-    margin-right: auto;
-    margin-left: auto;
+.screenshot-container {
+    padding-bottom: 20px;
+    
+    .slide-screenshot {
+        display: block;
+        width: 85%;
+        height: auto;
+        margin-right: auto;
+        margin-left: auto;
+    }
 }
 
 .app-link {
